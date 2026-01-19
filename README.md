@@ -4,13 +4,13 @@ A high-performance trading AI agent using Model Context Protocol (MCP) servers, 
 
 ## Features
 
-- 🤖 **Multi-Agent Architecture**: Strategy, Risk, and Execution agents working together
-- 📊 **Real-time Market Data**: WebSocket connection to Binance for live price feeds
-- 🧠 **AI-Powered Analysis**: Ollama LLM for market analysis and trading decisions
-- 🛡️ **Risk Management**: Automated risk assessment before trade execution
-- ⚡ **High Performance**: Redis caching, connection pooling, circuit breakers
-- 🔌 **MCP Server**: Standard protocol for AI tool integration
-- 🌐 **REST API**: Full HTTP API for external integrations
+- **Multi-Agent Architecture**: Strategy, Risk, and Execution agents working together
+- **Real-time Market Data**: WebSocket connection to Binance for live price feeds
+- **AI-Powered Analysis**: Ollama LLM for market analysis and trading decisions
+- **Risk Management**: Automated risk assessment before trade execution
+- **High Performance**: Redis caching, connection pooling, circuit breakers
+- **MCP Server**: Standard protocol for AI tool integration
+- **REST API**: Full HTTP API for external integrations
 
 ## Architecture
 
